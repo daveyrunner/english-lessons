@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Technical English: short, clear sentences</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f6;color:#17292c;font:17px/1.5 system-ui,sans-serif}main{max-width:800px;margin:auto;padding:14px}header,section{background:#fff;padding:20px;border:1px solid #d4e2e1;border-radius:12px;margin:12px 0}header{border-top:6px solid #176873}h1,h2,h3{line-height:1.2}h1{font-size:clamp(1.85rem,5vw,2.5rem)}.tag{color:#175764;font-weight:750;letter-spacing:.06em;font-size:.8rem}.model,details[open]{background:#ecf5f6;padding:12px;border-radius:7px}.model p,details p{margin:.4em 0}.pt{color:#43595d}article{border-bottom:1px solid #dbe6e7;padding:11px 0}article:last-child{border:0}label{display:block;font-weight:650}textarea,input{font:inherit;width:100%;padding:9px;border:1px solid #829c9e;border-radius:7px;margin:5px 0}.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.term{border:1px solid #d9e5e6;border-radius:7px;padding:9px}.term b,.term span{display:block}details{margin:7px 0}summary{cursor:pointer;color:#12606b;font-weight:690}button{font:inherit;padding:8px 13px;border:0;border-radius:7px;background:#176873;color:#fff;min-height:44px;cursor:pointer}button:disabled{opacity:.62;cursor:default}a{color:#0c5368}input:focus-visible,textarea:focus-visible,summary:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #a8620f;outline-offset:2px}#status{font-weight:750;overflow-wrap:anywhere}.minor{font-size:.88em}@media(max-width:540px){.terms{grid-template-columns:1fr}header,section{padding:15px}}
+</style><main><header><div class="tag">STUDENT HOMEWORK · TECHNICAL ENGLISH · 25–30 MINUTES</div><h1>Short, clear scientific sentences</h1><p>Have your Slide 6 open in another window. Try each question before revealing the model. Read your final answers aloud.</p><div class="model"><b>One main point per sentence. Name the subject. Keep the meaning.</b><p><b>Long:</b> The diagram is useful because it labels the key feature, but the video is hard to see from the back of the room.</p><p><b>Clearer:</b> The diagram labels the key feature. The video is hard to see from the back of the room.</p><p lang="pt-BR" class="pt">Uma ideia principal por frase. Nomeie o sujeito. Não elimine uma condição ou ressalva importante só para encurtar a frase.</p></div></header>
+<div id="exercises"></div>
+<section><h2>E · Say the terms aloud</h2><p>Capital letters mark the strong syllable. Say the word, then use it in a short sentence. The written guide is approximate; the Listen buttons use your device’s English voice.</p><div id="terms" class="terms"></div><p role="status" id="audio"></p><div class="model"><b>Pause and stress:</b> The <b>FORCEPS</b> were ready. / The <b>EQUIPMENT</b> was ready. / The image <b>MIGHT</b> be unclear.</div><p class="minor">Dictionary audio is linked where available. No audio recording is required.</p></section>
+<section><h2>F · Submit your homework</h2><div id="handoff" class="model" hidden>Use the full personal link in your teacher’s email to submit. You can still practise on this page.</div><label for="student-name">Your first name</label><input id="student-name" type="text" maxlength="80" autocomplete="off"><p id="answered"></p><p class="minor">Drafts are saved on this device when browser storage is available. Don’t enter client information, images or other confidential content. Only your teacher can view submitted answers. No GitHub or ChatGPT account is needed.</p><button type="button" id="submit">Submit homework</button><p role="status" id="status"></p></section></main>
+<script>
+const rows=[["A · Fix the recurring slips","The forceps ___ ready before the demonstration. (was / were)","were","Forceps is plural here. Compare: A pair of forceps was ready.","Forceps funciona como plural aqui. Em a pair of forceps, o núcleo é pair e pede was."],["A · Fix the recurring slips","The equipment ___ in a separate case. (was / were)","was","Equipment is uncountable and takes a singular verb.","Equipment é incontável e pede verbo no singular."],["A · Fix the recurring slips","The labels on the diagram ___ the openings. (show / shows)","show","Labels, not diagram, is the subject.","O sujeito é labels, no plural, não diagram."],["A · Fix the recurring slips","Correct the verb: The two labels on the diagram is clear.","The two labels on the diagram are clear.","Keep the main subject close in your mind: two labels → are.","Identifique o núcleo do sujeito: two labels → are."],["A · Fix the recurring slips","Correct two spellings: The diagram shows an oppening. We acessed the file yesterday.","The diagram shows an opening. We accessed the file yesterday.","Opening has one p. Accessed has two c’s and two s’s.","Opening tem um p. Accessed tem dois c e dois s."],["B · Keep the meaning of the modal","Rewrite with can: It is possible to enlarge the image.","The image can be enlarged.","Modal passive: can + be + past participle.","Voz passiva: can + be + particípio. Mantém a ideia de possibilidade."],["B · Keep the meaning of the modal","Rewrite with should: It is a good idea to check the labels before the talk.","The labels should be checked before the talk.","Should gives advice, not a strict rule.","Should expressa recomendação, não uma obrigação."],["B · Keep the meaning of the modal","Rewrite with might: Perhaps the image will be unclear.","The image might be unclear.","Might keeps the uncertainty. It does not mean the same as will.","Might mantém a incerteza. Evite transformar possibilidade em certeza."],["B · Keep the meaning of the modal","Write a sentence with must not to say that names must stay out of the public slides.","Student names must not appear on the public slides.","Must not means prohibited. Don’t have to means optional.","Must not = é proibido. Don’t have to = não é necessário."],["C · One main point per sentence","Split this into two short sentences. Keep the contrast: The first image shows the septum, while the second image shows the opening, which is marked with an arrow.","The first image shows the septum. The second image shows the opening, marked with an arrow.","Name the subject again when it changes. Keep the arrow attached to the opening.","Repita o sujeito quando ele mudar. Deixe claro que a seta indica a abertura."],["C · One main point per sentence","Make the condition explicit, then shorten: If unclear, it might not be easy for the audience to identify the opening. (The image is unclear.)","If the image is unclear, the audience might not see the opening.","Name what is unclear. Keep might; it preserves the original uncertainty.","Diga o que não está nítido. Mantenha might para preservar a incerteza."],["C · One main point per sentence","Replace the vague it: The slide shows an endoscope and a diagram. It has clear labels. (The diagram has the labels.)","The slide shows an endoscope and a diagram. The diagram has clear labels.","Repeat the noun when it could refer to two things.","Repita o substantivo quando it puder indicar duas coisas."],["D · Your own three-line explanation","With your Slide 6 in front of you, write three short sentences in your own words: (1) say what the slide shows; (2) describe one visible detail using a clear subject; (3) add a relevant caution or uncertainty with should or might. Use 8–18 words per sentence as a guide, not a rule. Do not add new clinical claims or confidential details.","Example of structure: This slide shows [topic]. The [specific feature] is visible in [part of the image]. The audience might miss [detail] without [visual cue].","Say it aloud. Check each subject and verb. Keep a necessary condition or qualification, even if a sentence becomes longer. Confirm the technical meaning against your slide.","Leia em voz alta. Confira sujeito e verbo. Mantenha condições ou ressalvas importantes e verifique o sentido técnico no slide."]], words=[["endoscope","EN-duh-skohp","https://dictionary.cambridge.org/pronunciation/english/endoscope"],["endoscopic","en-doh-SKOP-ik","https://dictionary.cambridge.org/pronunciation/english/endoscopic"],["forceps","FOR-seps","https://dictionary.cambridge.org/pronunciation/english/forceps"],["maxillary","MAK-sih-luh-ree (also mak-SIL-uh-ree)",""],["septum","SEP-tuhm",""],["fenestration","fen-uh-STRAY-shun",""],["infraorbital","in-fruh-OR-bi-tuhl",""],["technique","tek-NEEK","https://dictionary.cambridge.org/pronunciation/english/technique"],["equipment","ih-KWIP-muhnt","https://dictionary.cambridge.org/pronunciation/english/equipment"],["through","THROO (start with TH as in think)","https://dictionary.cambridge.org/pronunciation/english/through"],["opened","OH-puhnd (two syllables; finish with d)",""],["accessed","AK-sest (two syllables; finish with st)",""],["could","KUD (silent l)",""],["should","SHUD (silent l)",""],["might","MYTE (finish with t)",""]];
+const site='https://football-homework-submit.dtjohnson053.chatgpt.site', git='https://daveyrunner.github.io';
+const code=new URLSearchParams(location.hash.slice(1)).get('code')||'';
+const linkValid=/^[a-f0-9]{48}$/.test(code) && [site,git].includes(location.origin);
+const key='vet-clear-v1:'+code;
+const el=id=>document.getElementById(id);
+const add=(parent,kind,text)=>{const node=document.createElement(kind);if(text)node.textContent=text;parent.append(node);return node};
+let data={name:'',items:[],receipt:''}, sending=false;
+try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v && Array.isArray(v.items))data=v}catch{}
+const name=el('student-name'), submit=el('submit'), status=el('status');
+const fields=[];
+function save(){try{localStorage.setItem(key,JSON.stringify(data))}catch{}}
+function count(){el('answered').textContent=fields.filter(f=>f.value.trim()).length+' of '+rows.length+' answered.'}
+name.value=data.name||'';name.oninput=()=>{data.name=name.value;save()};
+let group='',part;
+rows.forEach(([section,prompt,answer,en,pt],i)=>{
+ if(group!==section){group=section;part=add(el('exercises'),'section');add(part,'h2',section);}
+ const a=add(part,'article'), lab=add(a,'label',(i+1)+'. '+prompt), f=add(a,i<3?'input':'textarea');
+ f.id='a'+(i+1);if(i<3)f.type='text';else f.rows=i===rows.length-1?5:2;
+ f.maxLength=i===rows.length-1?1400:500; lab.htmlFor=f.id;
+ const item=data.items[i]||(data.items[i]={first:'',value:'',reveal:false});
+ f.value=item.value||''; fields.push(f);
+ const first=()=>{if(!item.first&&f.value.trim())item.first=f.value.trim()};
+ f.onblur=()=>{first();save()};f.oninput=()=>{item.value=f.value;count();save()};
+ const d=add(a,'details');add(d,'summary','Reveal a model answer');
+ add(d,'p',answer);add(d,'p',en);const p=add(d,'p',pt);p.lang='pt-BR';p.className='pt';
+ d.ontoggle=()=>{if(d.open){first();item.reveal=true;save()}};
+});
+count();
+for(const [word,reading,url] of words){
+ const entry=add(el('terms'),'div');entry.className='term';add(entry,'b',word);add(entry,'span',reading);
+ const button=add(entry,'button','Listen');button.type='button';button.setAttribute('aria-label','Listen: '+word);
+ if(url){const a=add(entry,'a',' Dictionary audio');a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
+ button.onclick=()=>{
+  if(!('speechSynthesis' in window)){el('audio').textContent='Device voice is unavailable. Use the written guide or dictionary audio.';return}
+  const u=new SpeechSynthesisUtterance(word);u.lang='en-GB';u.rate=.82;
+  const voice=speechSynthesis.getVoices().find(v=>v.lang==='en-GB');if(voice)u.voice=voice;
+  u.onstart=()=>{el('audio').textContent='Playing '+word+'.'};
+  u.onerror=()=>{el('audio').textContent='Device voice unavailable. Try the written guide or dictionary audio.'};
+  speechSynthesis.cancel();speechSynthesis.speak(u);
+ };
+}
+const receiptOK=r=>typeof r==='string'&&/^[a-f0-9-]{36}$/.test(r);
+const finish=r=>{data.receipt=r;save();submit.disabled=true;status.textContent='Homework received. Receipt: '+r};
+if(!linkValid){el('handoff').hidden=false;submit.disabled=true}
+if(receiptOK(data.receipt))finish(data.receipt);
+submit.onclick=async()=>{
+ if(!linkValid||sending||receiptOK(data.receipt))return;
+ const who=name.value.trim();
+ if(!who){status.textContent='Enter your first name.';name.focus();return}
+ if(!fields.some(f=>f.value.trim())){status.textContent='Answer at least one question.';return}
+ const lines=['Technical English — short, clear scientific sentences','Student: '+who,'Slide 6 language review'];
+ rows.forEach((r,i)=>{const item=data.items[i],final=fields[i].value.trim();if(!item.first&&final)item.first=final;lines.push('',(i+1)+'. '+r[1],'First: '+(item.first||'[blank]'),'Final: '+(final||'[blank]'),'Model revealed: '+(item.reveal?'yes':'no'))});
+ save();sending=true;submit.disabled=true;status.textContent='Submitting…';
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+ try{
+ const response=await fetch(site+'/api/vet-submit',{method:'POST',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:who,invite:code,report:lines.join('\n')}),signal:controller.signal});
+ const ans=await response.json();
+ if(response.ok&&receiptOK(ans.receipt)){finish(ans.receipt);return}
+ status.textContent=response.status===409?'This link has already been used. Ask your teacher for a new one if needed.':response.status===403?'This link is not valid. Open the full link from your email.':'No receipt yet. Your draft is still here. Try Submit again.';
+ }catch{status.textContent='No receipt yet. Your draft is still here. Try Submit again.'}
+ finally{clearTimeout(timer);sending=false;submit.disabled=receiptOK(data.receipt)}
+};
+</script></html>
